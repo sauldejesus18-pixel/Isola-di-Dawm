@@ -1,0 +1,24 @@
+name: Estrai zip
+on:
+  push:
+    paths: ['*.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estrai e sposta nella radice
+        run: |
+          ls *.zip || exit 0
+          unzip -o *.zip -d _tmp
+          cp -r _tmp/*/. . 2>/dev/null || cp -r _tmp/. .
+          rm -rf _tmp *.zip
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Zip estratto" && git push)
