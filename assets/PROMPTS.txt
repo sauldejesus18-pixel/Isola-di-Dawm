@@ -1,0 +1,14 @@
+Stile comune: "detailed 16-bit JRPG pixel art, top-down 3/4 view, soft shading, rich limited palette, no text".
+PERSONAGGI (PNG sfondo TRASPARENTE, figura intera, rivolta a DESTRA, ~64x96):
+player.png: pirate captain original, navy bandana, open white shirt, dark trousers, cutlass at belt, determined look
+mira.png: young navigator girl, orange hat, teal vest, rolled map in hand, original design
+bandit.png: bandit with red headscarf, brown coat, curved sword
+boss.png: bandit chief, tall, black long coat, beard, big saber, scary
+TILE (PNG SEAMLESS 64x64, piastrellabili, senza oggetti):
+grass.png, sand.png, water.png (acqua con piccole onde)
+OGGETTI (sfondo trasparente):
+tree.png: dense leafy tree with thick roots, ~128x140
+chest.png: wooden treasure chest with gold bands, 48x48
+sign.png: wooden arrow signpost, 48x64
+pier.png: small wooden dock with a rowboat, 128x160
+Salva i file con questi nomi esatti in assets/. Quelli mancanti usano il disegno di riserva.
