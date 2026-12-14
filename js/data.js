@@ -1,0 +1,3 @@
+export const FRUITS={canon:{name:'Kuro-Kuro no Mi (Gravità - Stadio 1)',swim:false,pw:1.25},inedito:{name:'Frutto Sconosciuto (???)',swim:false,pw:1.1},none:{name:'Nessun Frutto (Haki)',swim:true,pw:1.0}};
+export const PASTS={orfano:{n:'Orfano di villaggio',hp:15,msg:'Cresciuto da solo, non ti arrendi mai.'},marina:{n:'Ex Marina',hp:5,pw:.1,msg:'Conosci le tattiche della Marina.'},figlio:{n:'Figlio di pirata',hp:0,pw:.15,msg:'Il mare ti scorre nel sangue.'}};
+export const CREW={name:'Mira',role:'Navigatrice',origin:'Isola di Dawn, figlia di un cartografo',dream:'Disegnare la mappa del mondo intero',secret:'Custodisce la Mappa della Rotta di suo padre',quest:'Sconfiggi 3 banditi per liberare il suo villaggio'};
